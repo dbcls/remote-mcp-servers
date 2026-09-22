@@ -1,10 +1,9 @@
-# Life-Science Remote MCP Server List (Audit Update)
+# A Curated List of Life-Science Remote MCP Servers
 
-**Verified: 2026-09-18**
-This is a differential update of the previous version (https://hackmd.io/zTFMecEjQzSx2WY-IQrIXw ). Not every endpoint in the main table was re-probed each cycle (most are not directly reachable from this environment and were checked via web sources). Completeness is not claimed; open items are listed at the end.
+**Last verified: 2026-09-18**
+This list is curated and periodically re-verified. Earlier working revisions were kept on HackMD (https://hackmd.io/zTFMecEjQzSx2WY-IQrIXw ). Not every endpoint is re-probed each cycle — many are not directly reachable and are verified via official documentation, repositories, and other web sources — so completeness is not claimed; open items are listed at the end.
 
-Subject areas have been normalized to English controlled/established vocabulary (previous mixed Japanese/English values replaced after confirming meaning).
-
+Subject areas use English controlled/established vocabulary.
 ---
 
 ## A. Public hosted remote MCP
@@ -90,7 +89,9 @@ Subject areas have been normalized to English controlled/established vocabulary 
 
 ---
 
-## Changes this round (2026-09-18)
+## Changelog
+
+### 2026-09-18
 
 - **Added (main table):**
   - Expasy SPARQL Assistant MCP (SIB, official-public) — public endpoint confirmed in official repo
